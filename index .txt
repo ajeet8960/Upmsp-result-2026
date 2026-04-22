@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPMSP Result 2026</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            padding: 20px;
+        }
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        .card {
+            background: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body><header>
+    <h1>UPMSP Result 2026</h1>
+    <p>UP Board Result 2026 Check (Demo Website)</p>
+</header><nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav><div class="container">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>Yahan aap apne bare me likh sakte ho. Jaise aap student ho, kya seekh rahe ho, ya kya kaam karte ho.</p>
+    </div><div class="card">
+    <h2>Mera Goal</h2>
+    <p>Yahan aap apna goal likh sakte ho. Jaise online paise kamana, coding seekhna, ya business start karna.</p>
+</div>
+
+<div class="card">
+    <h2>Contact</h2>
+    <p>Email: example@gmail.com</p>
+    <p>Phone: 1234567890</p>
+</div>
+
+</div><footer>
+    <p>© 2026 Meri Website</p>
+</footer></body>
+</html>
